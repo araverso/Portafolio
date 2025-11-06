@@ -34,10 +34,11 @@
         </nav>
     </header>
     <main>
+        <hr>
         <section class="container mt-4 mb-4" id="sobremi">
             <div class="row">
                 <div class="col-md-5">
-                        <img src="./img/IMG_1909.JPG" class="img-fluid mx-auto d-block">
+                        <img src="./img/IMG_1909.JPG" class="img-fluid mx-auto d-block" alt="Foto propia">
                 </div>
                 <div class="col-md-7" py-3>
                 <h1 class="text-center">Araceli Maldonado Clar</h1>
@@ -47,7 +48,7 @@
                     <li>Estudiante de la Licenciatura en Astronomía (UNLP)</li>
                     <li>Interes en la Ciencia, tecnología, información y la música </li>
                 </ul>
-                <a href="https://github.com/araverso"><img src="./img/github-brands-solid-full.svg" width="8%"></a>
+                <a href="https://github.com/araverso"><img src="./img/github-brands-solid-full.svg" width="8%" alt="Ícono de Github"></a>
                 </div>
             </div>
         </section>
@@ -60,7 +61,7 @@
                         <div class="card-body">
                             <h3 class="card-title">Biblioteca en Python</h3>
                             <p class="card-text">Modelo de biblioteca digital a la que pueden acceder bibliotecarias y usuarios. Las bibliotecarias tienen acceso al catálogo y a la información de todos los usuarios registrados en el sistema. En el catálogo, a través de funciones, pueden agregar, quitar y modificar libros (definidos como diccionarios). Los usuarios puedenn registrarse, iniciar sesión, ver y buscar en el catálogo, solicitar o renovar libros y ver su información como usuario.</p>
-                            <img src="./img/Biblioteca.png" class="img-fluid mx-auto d-block">
+                            <img src="./img/Biblioteca.png" class="img-fluid mx-auto d-block" alt="Imagen de referencia de proyecto en Python">
                             <a href="https://github.com/araverso/Biblioteca-Python">Enlace al proyecto</a>
                             <a href="https://docs.google.com/presentation/d/1beSaEFTssYhW8EIIWPu8DXvAbCAjqZqbnHL83SwnQlY/edit?usp=sharing">Presentación del proyecto</a>
                         </div>
@@ -71,7 +72,7 @@
                         <div class="card-body">
                             <h3 class="card-title">Página Web: HTML, CSS y JS</h3>
                             <p class="card-text">Modelo de página web de venta de accesorios con HTML, CSS y JS. Incluye Bootstrap.</p>
-                            <img src="./img/FrontEnd.png" class="img-fluid mx-auto d-block">
+                            <img src="./img/FrontEnd.png" class="img-fluid mx-auto d-block" alt="Imagen de referencia de página web">
                             <a href="https://github.com/araverso/ganimedes-frontend">Enlace al proyecto</a>
                             <a href="https://araverso.github.io/ganimedes-frontend/">Enlace a la página</a>
                         </div>
@@ -82,8 +83,8 @@
                         <div class="card-body">
                             <h3 class="card-title">Página Web: Bootstrap</h3>
                             <p class="card-text">Página web de portafolio hecha con HTML y Bootstrap.</p>
-                            <a href="#">Enlace al proyecto</a>
-                            <a href="#">Enlace a la página</a>
+                            <a href="https://github.com/araverso/Portafolio">Enlace al proyecto</a>
+                            <a href="https://araverso.github.io/Portafolio/">Enlace a la página</a>
                         </div>
                     </div>
                 </div>
@@ -167,26 +168,25 @@
         </form>
     </section>
 </main>
-        <script>
+<footer>
+    <div class=" text-center p-4" style="background-color: #B3BFFF;">
+        <p><i>Desarrollado por Araceli Maldonado Clar - 2025 - Github</i></p>
+    </div>
+</footer>
+    <script>
         document.getElementById('contact-form').addEventListener('submit', function (e) {
             e.preventDefault();
-
-
             const btnText = document.getElementById('btn-enviar');
             const spinner = document.getElementById('btn-spinner');
             const submitBtn = document.getElementById('submit-btn');
             const successAlert = document.getElementById('alert-success');
             const errorAlert = document.getElementById('alert-error');
-
-
             // Estado de carga
             btnText.textContent = 'Enviando...';
             spinner.classList.remove('d-none');
             submitBtn.disabled = true;
             successAlert.classList.add('d-none');
             errorAlert.classList.add('d-none');
-
-
             // Enviar a Formspree
             fetch(this.action, {
                 method: 'POST',
@@ -209,7 +209,6 @@
                 });
         });
     </script>
-
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
 </body>
 </html>
